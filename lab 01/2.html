@@ -1,0 +1,63 @@
+<!-- 
+2.Write an HTML snippet with CSS for following effects: (A)
+a.Link aŌer visited red color before visited orange color
+b.Add special style(change color,font size etc) to first line of paragraph
+c.Add special style (change color,font size etc) to first leƩer of paragraph
+d.Change background color to yellow when user select parƟcular text
+e.Add special style to an element when user mouse over it. -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    a:visited {
+        color: red;
+    }
+
+    a:link{
+        color: orange;
+    }
+
+    p::first-line {
+        color: cyan;
+        font-weight: 700;
+        font-size:larger;
+    }
+    p::first-letter{
+        color: red;
+        font-size: xx-large;
+    }
+    p::selection{
+        background-color: yellow;
+    }
+    button{
+        background-color: blue;
+        color: white;
+    }
+    button:hover{
+        height: 100px;
+        width: 100px;
+        font-size: xx-large;
+    }
+</style>
+
+<body>
+    <a href="##">google</a>
+    <a href="nira.c" >niraj</a>
+    <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga nulla dolor cumque. Ullam sunt omnis sapiente ab
+        officiis nihil natus ducimus doloremque id, nobis esse error repellendus quasi numquam blanditiis nostrum
+        tempora? Quas, similique officia. Possimus ipsa mollitia reprehenderit, voluptatibus voluptas ullam explicabo
+        eius! Autem odio magnam nam commodi dolorem tempora debitis, maiores et laborum consequuntur itaque nemo,
+        aspernatur repellendus vero sed dicta consequatur voluptates corrupti delectus aperiam accusamus, nesciunt cum
+        esse? Enim maxime unde veniam consequatur voluptatum illum dicta. Sequi culpa a, facere quo deserunt ratione,
+        voluptatibus esse, nesciunt veritatis odio odit eligendi soluta voluptatum blanditiis aperiam incidunt eos.
+    </p>
+    <button>Hover</button>
+</body>
+
+</html>

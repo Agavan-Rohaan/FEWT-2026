@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 
+1.Write HTML, CSS3 code for following animaƟon effects (A)
+a.changing background color of div from red to yellow.
+b.moving div from LeŌ to right, right to boƩom, boƩom to leŌ and leŌ to top.
+c.put delay of 2s in animaƟon.
+d.Change animaƟon-iteraƟon count property of program 2 to run infinite Ɵmes
+e.Change animaƟon direcƟon property to run it in reverse order.
+f.Change value of animaƟon-Ɵming-funcƟon property to change the speed of animaƟon -->
+<style>
+    .a {
+        display: flex;
+        align-items: center;
+        height: 200px;
+        width: 300px;
+        background-color: red;
+        animation-name: colorChange;
+        animation-duration: 1s;
+    }
+
+    @keyframes colorChange {
+        from {
+            background-color: red;
+        }
+
+        to {
+            background-color: yellow;
+        }
+    }
+
+    .b {
+        width: 100px;
+        height: 100px;
+        background-color: blue;
+        animation-name: circulate;
+        animation-duration: 2s;
+        animation-delay: 2s; /* c */
+        animation-iteration-count: infinite; /* d */
+        animation-direction: reverse; /* e */
+        animation-timing-function: ease-in; /* f */
+        position: absolute;
+    }
+    @keyframes circulate {
+        0%{
+            left: 0%;
+            top: 0%;
+        }
+        25%{
+            left: 50%;
+            top: 0%;
+        }
+        50%{
+            left: 50%;
+            top: 50%;
+        }
+        75%{
+            left: 0%;
+            top: 50%;
+        }
+        100%{
+            left: 0%;
+            top: 0%;
+        }
+    }
+</style>
+
+<body>
+    <!-- <div class="a">
+        changing background color of div from red to yellow
+    </div> -->
+
+    <div class="b"></div>
+</body>
+
+</html>
