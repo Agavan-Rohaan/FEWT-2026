@@ -1,0 +1,38 @@
+<!-- 8. write a jQuery to hide all siblings when clicked on a button. (A) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <button id="onlyHide">Click</button>
+    <button id="Toggle">Click for Toggle</button>
+    <br><br>
+
+    <div style="border: 2px solid rebeccapurple;">
+        <h1 id="myDiv">child 1 with id "myDiv"</h1>
+        <h1>child 2</h1>
+        <h1 >child 3</h1>
+        <h1>child 4</h1>
+    </div>
+
+    <script>
+        $(document).ready(function () {
+            $("#onlyHide").click(function () {
+                $("#myDiv").siblings().hide()
+            })
+            $("#Toggle").click(function () {
+                $("#myDiv").siblings().toggle()
+            })
+        })
+    </script>
+</body>
+
+</html>

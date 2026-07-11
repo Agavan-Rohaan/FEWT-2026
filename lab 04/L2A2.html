@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- WAP in JavaScript to prime number between the given range of number. (A) -->
+<body>
+    <script>
+        let fNum = parseInt(prompt("Enter first number : "))
+        let lNum = parseInt(prompt("Enter last number : "))
+        for(i=fNum ; i<=lNum ; i++)
+    {
+        c=0
+        for(j=1 ; j<i ; j++){
+            if(i%j==0)
+        {
+            c++;
+        }
+        }
+        if(c==1)
+        {
+            document.write(i+"&nbsp")
+        }
+    }
+    </script>
+    </body>
+</html>

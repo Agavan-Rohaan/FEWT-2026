@@ -1,0 +1,32 @@
+<!-- 1. write a jQuery to fade object when clicked on it. (A) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <button id="btn1">Fade in</button>
+    <button id="btn2">Fade out</button>
+
+    <h1>HELLO WORLD</h1>
+
+    <script>
+        $(document).ready(function () {
+            $("#btn1").click(function () {
+                $("h1").fadeOut()
+            })
+            $("#btn2").click(function () {
+                $("h1").fadeIn()
+            })
+        })
+    </script>
+</body>
+
+</html>

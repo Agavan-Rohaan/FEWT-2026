@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="myid">Click Here</h1>
+
+    <script>
+        function change(){
+            document.getElementById("myid").style.backgroundColor = "red"
+        }
+        element = document.getElementById("myid")
+        element.addEventListener('click',change)
+    </script>
+</body>
+</html>

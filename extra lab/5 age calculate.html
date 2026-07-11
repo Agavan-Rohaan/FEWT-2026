@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 5. Calculate a person's Age from their Date of Birth. (B)
+        // d = prompt("Enter Birth date(MM/DD/YYYY) : ")
+        // d = "2006-02-30"
+        
+        birthDate = new Date(2006,5,2)
+        currentDate = new Date()
+        age = currentDate.getFullYear() - birthDate.getFullYear()
+
+        if (currentDate.getMonth() < birthDate.getMonth() ||
+            (currentDate.getMonth() == birthDate.getMonth() &&
+                currentDate.getDate() < birthDate.getDate())) {
+                    age-- 
+        }
+        document.write(age)
+
+
+    </script>
+</body>
+
+</html>

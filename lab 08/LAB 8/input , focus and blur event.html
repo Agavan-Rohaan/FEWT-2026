@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+    <!-- input() , change() , focus() , blur() -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="myId">Name</label>
+    <input type="text" id="myId"  onblur="resetBG()"> <!-- onblur="resetBG()"-->
+    <div id="displayDiv"></div>
+    
+    <script>
+        inputElement = document.getElementById("myId")
+        display = document.getElementById("displayDiv")
+        
+        function displayInputText(){
+            display.innerHTML = inputElement.value
+        }
+        inputElement.addEventListener('change' , function displayInputText(){
+            display.innerHTML = inputElement.value
+        })
+        // inputElement.addEventListener('focus' , function changeBG(){
+        //     inputElement.style.backgroundColor="green"
+        // })
+        function resetBG(){
+            inputElement.style.backgroundColor=""
+        }
+        
+    </script>
+</body>
+</html>

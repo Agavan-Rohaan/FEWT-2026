@@ -1,0 +1,26 @@
+<!-- 3. WAP to recognize which keyboard event is ƒired. (B) -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <label for="keydown">keydown</label>
+    <input type="text" id="keydown" onkeydown="check(event)" >
+
+    <label for="keypress">keypress</label>
+    <input type="text" id="keypress" onkeypress="check(event)">
+
+    <label for="keyup">keyup</label>
+    <input type="text" id="keyup" onkeyup="check(event)">
+
+    <script>
+        function check(e){
+            console.log(e.key)
+            console.log(e.type)
+        }
+    </script>
+</body>
+</html>

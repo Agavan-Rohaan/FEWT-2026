@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<!-- click , dblclick -->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div id="myBox" onmouseup="fup()" onmousedown="fdown()" onclick="fclick()" ondblclick="fdblclick()"></div>
+    <script>
+        element = document.getElementById("myBox");
+        //CSS using JS
+        element.style.height = '100px'
+        element.style.width = "200px"
+        element.style.backgroundColor = "tomato"
+        element.style.color = 'white'
+        element.innerText = "Do mouse event"
+        element.style.display = "flex"
+        element.style.alignItems = "center"
+        element.style.justifyContent = "center"
+
+        function fup(){
+            element.innerText = "Mouse is Up 😀"
+        }
+        // function fclick() {
+        //     element.innerText = "Click Event Fire"
+        // }
+        function fdblclick(){
+            element.innerText = "Double Click Event Fire"
+        }
+        function fdown(){
+            element.innerText = "Mouse down"
+        }
+
+
+    </script>
+</body>
+
+</html>

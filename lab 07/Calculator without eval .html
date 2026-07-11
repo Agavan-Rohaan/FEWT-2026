@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator using eval function</title>
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        #calculator {
+            width: 400px;
+            background-color: rgb(56, 55, 56);
+
+        }
+
+        .row {
+            display: flex;
+            justify-content: space-between;
+            margin: 20px;
+        }
+
+        button {
+            height: 70px;
+            width: 70px;
+            font-size: 30px;
+            cursor: pointer;
+        }
+
+        #display {
+            width: 100%;
+            border: none;
+            padding: 20px;
+            text-align: right;
+            background-color: rgb(107, 107, 110);
+            color: white;
+            font-size: 30px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HTML -->
+    <div id="calculator">
+        <input id="display" readonly>
+        <div id="keys">
+            <div class="row">
+                <button onclick="appendToDisplay('+')">+</button>
+                <button onclick="appendToDisplay('7')">7</button>
+                <button onclick="appendToDisplay('8')">8</button>
+                <button onclick="appendToDisplay('9')">9</button>
+            </div>
+            <div class="row">
+                <button onclick="appendToDisplay('-')">-</button>
+                <button onclick="appendToDisplay('4')">4</button>
+                <button onclick="appendToDisplay('5')">5</button>
+                <button onclick="appendToDisplay('6')">6</button>
+            </div>
+            <div class="row">
+                <button onclick="appendToDisplay('*')">*</button>
+                <button onclick="appendToDisplay('1')">1</button>
+                <button onclick="appendToDisplay('2')">2</button>
+                <button onclick="appendToDisplay('3')">3</button>
+            </div>
+            <div class="row">
+                <button onclick="appendToDisplay('/')">/</button>
+                <button onclick="appendToDisplay('0')">0</button>
+                <button onclick="appendToDisplay('.')">.</button>
+                <button onclick="calculate()">=</button>
+            </div>
+            <div style="display: flex; justify-content: center;">
+                <button onclick="clearDisplay()">C</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- javascript -->
+    <script>
+        dispaly = document.getElementById("display")
+
+        function appendToDisplay(key) {
+            dispaly.value += key
+        }
+        function calculate() {
+            try {
+                let expression = dispaly.value;
+
+                // Convert expression into tokens
+                let tokens = expression.match(/(\d+\.?\d*|[+\-*/])/g);
+
+                let values = [];
+                let operators = [];
+
+                function precedence(op) {
+                    if (op === '+' || op === '-') return 1;
+                    if (op === '*' || op === '/') return 2;
+                    return 0;
+                }
+
+                function applyOperator() {
+                    let b = values.pop();
+                    let a = values.pop();
+                    let op = operators.pop();
+
+                    switch (op) {
+                        case '+':
+                            values.push(a + b);
+                            break;
+                        case '-':
+                            values.push(a - b);
+                            break;
+                        case '*':
+                            values.push(a * b);
+                            break;
+                        case '/':
+                            values.push(a / b);
+                            break;
+                    }
+                }
+
+                for (let token of tokens) {
+                    if (!isNaN(token)) {
+                        values.push(parseFloat(token));
+                    } else {
+                        while (
+                            operators.length &&
+                            precedence(operators[operators.length - 1]) >= precedence(token)
+                        ) {
+                            applyOperator();
+                        }
+                        operators.push(token);
+                    }
+                }
+
+                while (operators.length) {
+                    applyOperator();
+                }
+
+                dispaly.value = values[0];
+            }
+            catch {
+                dispaly.value = "Error";
+            }
+        }
+        function clearDisplay() {
+            dispaly.value = ""
+        }
+    </script>
+</body>
+
+</html>

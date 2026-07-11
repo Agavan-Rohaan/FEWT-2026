@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+    // Original Array
+    let b = ["hello","my","name"];
+    b.splice(1)
+    // console.log(b)
+    document.write(b)
+    let arr = [30, 10, 50, 20];
+
+    document.write("<b>Original Array:</b> " + arr + "<br><br>");
+
+    // push() -> Add element at end
+    arr.push(40);
+    document.write("<b>After push(40):</b> " + arr + "<br><br>");
+
+    // pop() -> Remove last element
+    arr.pop();
+    document.write("<b>After pop():</b> " + arr + "<br><br>");
+
+    // unshift() -> Add element at beginning
+    arr.unshift(5);
+    document.write("<b>After unshift(5):</b> " + arr + "<br><br>");
+
+    // shift() -> Remove first element
+    arr.shift();
+    document.write("<b>After shift():</b> " + arr + "<br><br>");
+
+    // splice() -> Add/Remove elements
+    // splice(position, deleteCount, newElement)
+    arr.splice(2);
+    document.write("<b>After splice(2):</b> " + arr + "<br><br>");
+
+    // sort() -> Sort array elements
+    arr.sort();
+    document.write("<b>After sort():</b> " + arr + "<br><br>");
+
+    // reverse() -> Reverse array
+    arr.reverse();
+    document.write("<b>After reverse():</b> " + arr + "<br><br>");
+
+    // length property
+    document.write("<b>Array Length:</b> " + arr.length);
+
+    document.write("<br><br><br><br>")
+
+   
+
+    </script>
+    
+</body>
+</html>

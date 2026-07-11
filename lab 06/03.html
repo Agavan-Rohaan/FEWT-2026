@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 3. WAP to display students stored in array. (A) -->
+<body>
+    
+    <script>
+        student = [
+            s1 = {
+                name : "Himesh" ,
+                sem : 3 ,
+                roll : 223
+            },
+            s2 = {
+                name : "Deep" ,
+                sem : 3 ,
+                roll : 269
+            },
+            s3 = {
+                name : "Ritul" ,
+                sem : 3 ,
+                roll : 220
+            },
+            s4 = {
+                name : "jeel" ,
+                sem : 3 ,
+                roll : 225
+            },
+        ]
+
+        document.write("<table border = 1px solid>")
+            document.write("<tr> <th> Name </th> <th> sem </th> <th> roll number </th> </tr>")
+
+            for(i=0 ; i<4 ; i++)
+        {
+            document.write(`<tr> <td> ${student[i].name} </td> `)
+            document.write(`<td> ${student[i].sem} </td>`)
+            document.write(`<td> ${student[i].roll} </td> </tr> `)
+        }
+
+        document.write("</table>")
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- 1. write a jQuery program to hide element with id "myEle" when clicked on a button (A) -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    
+        <style>
+            #myEle{
+                color: red;
+            }
+        </style>
+</head>
+
+<body>
+
+    <button id="btn">Hide myEle</button>
+    <button id="btn2">Show myEle</button>
+    <h1 id="myEle">Hello</h1>
+    <h3 id="myEle">hiii</h3>
+
+    <script>
+        $(document).ready(function () {
+            $("#btn").click(function () {
+                $("#myEle").hide()
+            })
+            $("#btn2").click(() => {
+                $("#myEle").show()
+            })
+        });
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height: 100px;
+            width: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: tomato;
+            color: white;
+            margin-bottom: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="myBox"  onmouseup="releaseMouse()" onmouseover="mouseoverEvent()">Do Mouse Event</div>
+
+    <script>
+        element = document.getElementById("myBox");
+        // function clickEvent(){
+        //     element.innerHTML = "Click Event Fire😄"
+        // }
+        element.addEventListener('dblclick' , function doubleClickEvent(){
+            element.innerHTML = "Double Clicked✌️"
+        })
+        element.addEventListener('mousedown' , function mousedownEvent(){
+            element.innerHTML = "Mouse Down press👇🏻"
+        })
+        function releaseMouse(){
+            element.innerHTML = "Mouse Up!!!!!"
+        }
+        function mouseoverEvent(){
+            console.log("mouse enter")
+            element.innerHTML = "Mouse Enter in My Box"
+        }
+        element.addEventListener('mouseout' , function mouseoutEvent(){
+            element.innerHTML = "Mouse leave My box!!!"
+        })
+        element.addEventListener('mousemove' , () => {
+            console.log("mouse move!!!")
+            element.innerHTML = "Mouse Move!!!"
+        })
+        
+    </script>
+</body>
+</html>

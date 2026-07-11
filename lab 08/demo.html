@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Checkbox Selected Values</title>
+</head>
+<body>
+
+    <h3>Select Roll Numbers</h3>
+
+    <input type="checkbox" class="checkBoxClass" value="101" onchange="showSelected(event)"> 101 <br>
+    <input type="checkbox" class="checkBoxClass" value="102" onchange="showSelected()"> 102 <br>
+    <input type="checkbox" class="checkBoxClass" value="104" onchange="showSelected()"> 104 <br>
+    <input type="checkbox" class="checkBoxClass" value="103" onchange="showSelected()"> 103 <br>
+    <input type="checkbox" class="checkBoxClass" value="105" onchange="showSelected()"> 105 <br><br>
+
+    <b>Selected Roll Numbers:</b>
+    <p id="result"></p>
+
+    <script>
+        function showSelected(e) {
+            let checkboxes = document.getElementsByClassName("checkBoxClass");
+            console.log(checkboxes)
+            let selected = [];
+
+            for(i=0 ; i<checkboxes.length ; i++) {
+                if (checkboxes[i].checked) {
+                    selected.push(checkboxes[i].value);
+                }
+            };
+
+            document.getElementById("result").innerHTML = selected.join(", ");
+        }
+    </script>
+
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   
+</head>
+
+<body>
+    <h1 onclick="a()">Hello</h1>
+    <h1>nilesh</h1>
+     <script>
+        function a() {
+            document.getElementsByTagName("h1")[0].innerHTML = "Arjun Balaji"
+        }
+            document.getElementsByTagName("h1")[1].innerHTML = "Arjun Balaji"
+
+    </script>
+
+</body>
+
+</html> -->

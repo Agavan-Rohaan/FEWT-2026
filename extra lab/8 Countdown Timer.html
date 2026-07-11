@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 8. Build a Countdown Timer for the Next New Year. (B)
+        // avengers doomsday countdown
+        doomsdayDate = new Date(2026,11,18)
+        currentDate = new Date()
+
+        function timer(){
+            //getTime()
+            diff = doomsdayDate.getTime() - currentDate.getTime()
+            
+            day = Math.floor(diff / (1000*60*60*24))
+            diff %= (1000*60*60*24)
+
+            hour = Math.floor(diff / (1000*60*60))
+            diff %= (1000*60*60)
+
+            minute = Math.floor(diff / (1000*60))
+            diff %= (1000*60)
+
+            second = Math.floor(diff / (1000))
+
+            document.write(`<h1>${day} day ${hour} hours ${minute} minute and ${second} second</h1>`)
+        }
+        setInterval(timer,1000)
+
+    </script>
+</body>
+
+</html>

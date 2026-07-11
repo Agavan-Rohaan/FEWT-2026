@@ -1,0 +1,26 @@
+<!-- 4. write a jQUery program to get content of textbox and set to paragraph with "data" class. (B) -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Textbox to Paragraph</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+    <input type="text" id="txtData" placeholder="Enter text">
+    <button id="btnShow">Show</button>
+
+    <p class="data"></p>
+
+    <script>
+        $(document).ready(function () {
+            $("#btnShow").click(function () {
+                var text = $("#txtData").val(); // Get textbox content
+                $(".data").text(text);          // Set content to paragraph
+                $("input").val("")
+            });
+        });
+    </script>
+
+</body>
+</html>

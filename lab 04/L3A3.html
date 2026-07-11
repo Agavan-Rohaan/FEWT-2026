@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        let row = parseInt(prompt("enter row : "))
+        let choice = parseInt(prompt("enter choice(1,2 or 3) : "))
+
+        if (choice == 1) {
+            
+            for (let i = 0; i < row; i++) {
+                for (let j = 0; j < row; j++) {
+                    if (i == 0 || i == row - 1 || j == 0 || j == row - 1) {
+                        document.write("* ")
+                    }
+                    else {
+                        document.write("&nbsp; &nbsp;")
+                    }
+                }
+                document.write("<br/>")
+            }
+        }
+
+        else if (choice == 2) {
+
+            for (i = row; i > 0 ; i--) {
+                for(j=0 ; j<i ; j++){
+                    document.write("# ")
+                }
+                document.write("<br/>")
+            }
+        }
+
+        else if(choice==3){
+            num=1
+            for(i=0 ; i<row ; i++){
+                for(j=0 ; j<=i ; j++){
+                    document.write(num+"&nbsp;")
+                    num++
+                }
+                document.write("<br/>")
+
+            }
+        }
+
+    </script>
+</body>
+
+</html>

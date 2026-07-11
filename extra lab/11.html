@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        // 11. Calculate Total Days, Weekends, and Working Days between two dates. (B)
+        startDate = new Date(2026, 5, 28)
+        endDate = new Date(2026, 6, 31)
+
+        totalDay = 0
+        weekends = 0
+
+        startDay = startDate.getTime()
+        endDay = endDate.getTime()
+
+
+        while (startDay < endDay) {
+            d = new Date(startDay)
+            totalDay++
+
+            if (d.getDay() == 0 || d.getDay() == 6) {
+                weekends++
+            }
+
+            startDay += (1000 * 60 * 60 * 24)
+        }
+        workingDay = totalDay - weekends
+
+        document.write("Total Days: " + totalDay + "<br>");
+        document.write("Weekend Days: " + weekends + "<br>");
+        document.write("Working Days: " + workingDay);
+    </script>
+</body>
+
+</html>

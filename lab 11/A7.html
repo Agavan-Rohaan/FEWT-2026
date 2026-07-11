@@ -1,0 +1,38 @@
+<!-- 7. write a jQuery program to set background of an element to red when mouse enter on all paragraphs (A) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+    <p>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quaerat praesentium repudiandae distinctio eos qui
+        perferendis suscipit sunt consequatur cum modi, doloremque dolore iure nobis, eius necessitatibus id veniam
+        adipisci maiores nulla magnam quis harum iusto soluta. Vitae saepe ipsa laborum at unde similique explicabo
+        debitis. Quam quidem, vitae suscipit, iusto laboriosam perspiciatis excepturi rerum libero ad deleniti nam error
+        eum ab deserunt vel eveniet cupiditate nisi, obcaecati possimus temporibus labore. In sint quos fugiat. Sunt
+        incidunt odio similique atque repellendus eos deserunt explicabo, doloribus molestiae nulla dolor sequi
+        laudantium praesentium voluptate, modi ex consectetur nisi? Veniam repellat blanditiis unde tempore!
+    </p>
+
+    <script>
+        $(document).ready(function () {
+            $("p").mouseenter(function () {
+                $("p").css({backgroundColor : "red"})
+            })
+            $("p").mouseout(function () {
+                $("p").css({backgroundColor : ""})
+            })
+            
+        })
+    </script>
+</body>
+
+</html>

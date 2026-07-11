@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- select() , submit() , invalid() -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <form action="" onsubmit="formSubmit(event)">
+        <label for="name">Name</label>
+        <input type="" id="name" oninvalid="invalidShow(event)" required>
+        <br><br>
+        <input type="text" id="selectid" value="Select This" onselect="selectedItemShow()">
+<br><br>
+        <input type="submit">
+        <div id="mybox" style="height: 100px; width: 200px;"></div>
+    </form>
+
+    <script>
+        function selectedItemShow(){
+            document.getElementById("mybox").innerHTML = "Select Event Fires!!!"
+        }
+
+        function formSubmit(e){
+            e.preventDefault();
+            console.log(e)
+            alert('form submited !!!!')
+        }
+        function invalidShow(e){
+            console.log(e)
+            alert("Please enter valid info")
+        }
+    </script>
+
+</body>
+</html>

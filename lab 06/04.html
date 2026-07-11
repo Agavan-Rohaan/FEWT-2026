@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 4. WAP to display products stored in array. (B) -->
+
+<body>
+    <script>
+        product = [
+            p1 = {
+                name: "Wireless Headphones",
+                category: "Electronics",
+                price: "$4.99"
+            },
+            p2 = {
+                name: "Coffee Mug",
+                category: "Home & Kitchen",
+                price: "$1.99"
+            },
+            p3 = {
+                name: "Running Shoes",
+                category: "Sports",
+                price: "$10"
+            },
+            p4 = {
+                name: "Smartphone Case" ,
+                category : "Electronics" ,
+                price: "$1"
+            },
+
+        ]
+        document.write(`<div style="display:flex ; flex-direction: row; justify-content:space-around">`)
+        for(i=0 ; i<4 ; i++){
+            document.write(`<div style="height:300px; width:250px; border:1px solid red; border-radius: 25px;; text-align:center">`)
+                document.write(`<h1>product name : ${product[i].name}</h1>`)
+                document.write(`<h2>product category : ${product[i].category}</h2>`)
+                document.write(`<h4>product price : ${product[i].price}</h4>`)
+            document.write(`</div>`)
+        }
+        document.write("</div>")
+    </script>
+</body>
+
+</html>
+
+
+<!-- 
+p = {
+name: "" ,
+category : "" ,
+price: "$"
+}, -->

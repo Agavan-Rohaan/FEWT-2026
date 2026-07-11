@@ -1,0 +1,33 @@
+<!-- 2. WAP to recognize which mouse event is ƒired. (A) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+ 
+    <button onclick="check(event)">click</button> <br> <br>
+    <button ondblclick="check(event)">dblclick</button> <br> <br>
+    <button onmousedown="check(event)">mousedown</button> <br> <br>
+    <button onmouseup="check(event)">mouseup</button> <br> <br>
+    <button onmouseover="check(event)">mouseover</button> <br> <br>
+    <button onmouseout="check(event)">mouseout</button> <br> <br>
+    <button onmousemove="check(event)">mousemove</button> <br> <br>
+
+    <br><br>
+    <div id="result"></div>
+
+</body>
+
+<script>
+   function check(e){
+    document.getElementById("result").innerHTML = `<h1>Result : </h1><br/> <h3>${e.type}</h3>`
+   }
+</script>
+
+
+</html>

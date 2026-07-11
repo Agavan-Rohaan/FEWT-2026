@@ -1,0 +1,40 @@
+<!-- 1. WAP in JavaScript to make simple calculator using popup box. (A) -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+
+        while (true) {
+            a = prompt("enter num : ")
+            a = parseInt(a)
+            b = parseInt(prompt("enter num : "))
+            op = prompt("which operation do you want to perform \nEnter 1 for addition \nEnter 2 for subtraction\nEnter 3 for multiplication\nEnter 4 for division")
+
+            switch (op) {
+                case "1":
+                    alert("sum is = " + (a + b))
+                    break
+                case "2":
+                    alert("sub is = ", (a - b))
+                    break
+                case "3":
+                    alert(`${a} * ${b} = ${a * b}`)
+                    break
+                case "4":
+                    alert(`${a} / ${b} = ${a / b}`)
+                    break
+                default:
+                    alert("invalid choice!")
+            }
+        }
+    </script>
+</body>
+
+</html>

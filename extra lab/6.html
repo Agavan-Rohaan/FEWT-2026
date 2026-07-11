@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+// Write a program which asks distance to a building and angle to top of the building and
+// calculate the height of the building (B)
+        d = parseFloat(prompt("enter distance : "))
+        angel = parseFloat(prompt("enter angel : "))
+
+        h = d * Math.tan((angel*Math.PI)/180)
+        console.log(Math.PI)
+        document.write("height of the building is : ",Math.round(h))
+    </script>
+</body>
+
+</html>

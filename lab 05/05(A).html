@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- 5(A). Write a JavaScript that uses a loop that searches a word in sentence held in an array,
+returning the index of the word.  -->
+
+<body>
+    <script>
+        sentence = prompt("Enter sentence :");
+        // document.write(sentence)
+
+        arrayOfWords = sentence.split(" ");
+
+        word = prompt("Enter word :");
+        document.write(arrayOfWords.indexOf(word));
+
+        // for(i=0 ; i<arrayOfWords.length ; i++){
+        //     if(arrayOfWords[i] == word){
+        //         document.write("first index of "+arrayOfWords[i]+" is "+i);
+        //         break;
+        //     }
+        // }
+
+
+    </script>
+</body>
+
+</html>

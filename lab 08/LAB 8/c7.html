@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRUD</title>
+</head>
+<body>
+    <label for="name">Name :</label>
+    <input type="text" id="name">
+    <button onclick="add()" id="addId">ADD</button>
+    
+    <br><br>
+    <table border="1px solid black" style="width: 100%; background-color: rgb(158, 221, 176);">
+        <tr >
+            <th colspan="4">ID</th>
+            <th colspan="4">UserName</th>
+            <th colspan="4">Action</th>
+        </tr>
+
+        <tbody id="tblbody" style="text-align: center;">
+            <!-- add from script tag-->
+        </tbody>
+    </table>
+
+    <script>
+        arr = []
+        arrIndex = -1;
+        function add(){
+            username = document.getElementById("name").value;
+            console.log(username)
+            if(username == ''){
+                alert("Enter name!!!")
+                return;
+            }
+            if(arrIndex == -1){
+                arr.push(username);
+            }else{
+                arr[arrIndex] = document.getElementById("name").value
+                arrIndex = -1
+                document.getElementById("addId").innerHTML = "ADD"
+            }
+            
+            display()
+            document.getElementById("name").value = ""
+        }
+
+
+        function display() {
+            temp = " "; // to store all rows data
+
+            for (i = 0; i < arr.length; i++) {
+
+                temp += `
+                <tr style="text-align:'center'">
+                <td colspan="4"> ${i + 1} </td>
+                <td colspan="4"> ${arr[i]} </td>
+                <td colspan="4"> 
+                    <button onclick='edit(${i})' id=${i} class="button" style="background-color:rgb(129, 189, 230);"> Edit </button>  
+                    <button onclick='deleterow(${i})' id=${i} class="button" style="background-color:red;"> Delete </button> 
+                </td>
+                </tr>
+                
+                `
+
+            }
+            document.getElementById('tblbody').innerHTML = temp;
+        }
+        function edit(index){
+            username = document.getElementById("name");
+            username.value = arr[index];
+            document.getElementById("addId").innerHTML = "Edit";
+            arrIndex = index
+        }
+        function deleterow(index){
+            arr.splice(index , 1); //splice(inclusive index , length)
+            display()
+        }
+    </script>
+</body>
+</html>

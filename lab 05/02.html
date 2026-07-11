@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<!-- WAP to read an array from the user and sort them in ascending order. (A) -->
+
+<body>
+    <script>
+        let size = parseInt(prompt("Enter size of an array : "));
+        array = [size];
+        for (i = 0; i < size; i++) {
+            array[i] = parseInt(prompt("Enter number in array " + (i + 1) + " :"));
+        }
+
+        minNumber = 0
+        minIndex = 0
+
+        for (i = 0; i < size - 1; i++) {
+            minNumber = array[i]
+            minIndex = i
+            for (j = i + 1; j < size; j++) {
+                if (minNumber > array[j]) {
+                    minNumber = array[j]            
+                    minIndex = j
+                }
+            }
+            if (minIndex != i) {
+                array[minIndex] = array[i]
+                array[i] = minNumber;
+
+            }
+        }
+
+        for (i = 0; i < size; i++) {
+            document.writeln(array[i])
+        }
+    </script>
+</body>
+
+</html>
